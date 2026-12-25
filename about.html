@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="/favicon.png">
 <title>O nas</title>
 <style>
   * { margin:0; padding:0; box-sizing:border-box; }
@@ -12,12 +13,16 @@
   h2 { font-size:18px; margin:18px 0 8px; }
   p { margin-bottom:10px; color:#3a4149; }
   a.back { display:inline-block; margin-top:24px; color:#1a7f4e; }
+  .wrap{overflow-wrap:anywhere}
+  a:focus-visible{outline:3px solid #185ecd;outline-offset:3px}
+  .card,.grid>*{min-width:0}
+  @media(max-width:480px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.card{padding:10px}.wrap{padding:18px 12px}.btn{line-height:1.35}}
 </style>
 </head>
 <body>
 <div class="wrap">
   <h1>O nas</h1>
-  <p>Jesteśmy sklepem producenta: sprzedajemy oryginalne produkty bezpośrednio, bez pośredników i podróbek.</p><p>Każde zamówienie jest potwierdzane telefonicznie, a płatność następuje dopiero przy odbiorze — nie pobieramy żadnych przedpłat.</p><p>Jeśli masz pytania dotyczące produktu, dostawy lub zamówienia, napisz do nas — odpowiadamy w ciągu jednego dnia roboczego.</p>
+  <p>Przekazujemy zgłoszenie partnerom, aby mogli oddzwonić i ustalić szczegóły zamówienia.</p><p>Podczas rozmowy ustal liczbę opakowań, łączną cenę i sposób płatności.</p><p>Sprawdź koszt i termin dostawy przed potwierdzeniem zamówienia.</p><p><a href="/kontakt.html">Kontakt</a></p>
   <a class="back" href="/">← Powrót na stronę główną</a>
 </div>
 </body>
